@@ -6,4 +6,4 @@
     android:canRetrieveWindowContent="true"
     android:canPerformGestures="true"
     android:notificationTimeout="200"
-    android:description="Membaca soal di layar, bertanya ke Gemini, lalu mengetuk jawabannya." />
+    android:description="@string/svc_desc" />
